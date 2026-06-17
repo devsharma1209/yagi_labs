@@ -1,6 +1,0 @@
-__pycache__/
-*.pyc
-cache_verification/
-checkpoints_verification/
-*.pt
-results_*.json
